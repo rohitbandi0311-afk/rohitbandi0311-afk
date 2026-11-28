@@ -169,16 +169,13 @@
 <h2 align="center">◈ GITHUB ACTIVITY</h2>
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=rohitbandi0311-afk&show_icons=true&hide_border=true&bg_color=080808&title_color=FF8A32&icon_color=00E5FF&text_color=E6E6E6&ring_color=39FF88" alt="GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitbandi0311-afk&layout=compact&hide_border=true&bg_color=080808&title_color=FF8A32&text_color=E6E6E6" alt="Most used languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=rohitbandi0311-afk&hide_border=true&background=080808&stroke=333333&ring=FF6B00&fire=00E5FF&currStreakLabel=39FF88&sideLabels=BBBBBB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" alt="GitHub contribution streak" width="82%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rohitbandi0311-afk&bg_color=080808&color=E6E6E6&line=00E5FF&point=FF6B00&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=rohitbandi0311-afk&show_icons=true&hide_border=true&bg_color=080808&title_color=FF8A32&icon_color=00E5FF&text_color=E6E6E6&ring_color=39FF88" alt="GitHub statistics" width="100%" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitbandi0311-afk&layout=compact&hide_border=true&bg_color=080808&title_color=FF8A32&text_color=E6E6E6" alt="Most used languages" width="100%" />
+  <br/>
+  <img src="https://streak-stats.demolab.com/?user=rohitbandi0311-afk&hide_border=true&background=080808&stroke=333333&ring=FF6B00&fire=00E5FF&currStreakLabel=39FF88&sideLabels=BBBBBB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" alt="GitHub contribution streak" width="100%" />
+  <br/>
+  <img src="https://ghchart.rshah.org/FF6B00/rohitbandi0311-afk" alt="GitHub contribution calendar" width="100%" />
 </div>
 
 ---
