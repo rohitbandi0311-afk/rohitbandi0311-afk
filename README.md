@@ -185,11 +185,15 @@
 
 <br/>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/rohitbandi0311-afk/rohitbandi0311-afk/output/github-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
-  <br/>
-  <sub>⌁ The contribution snake follows my GitHub activity — refreshed automatically by GitHub Actions.</sub>
-</div>
+<table width="100%" bgcolor="#050505">
+  <tr>
+    <td align="center" bgcolor="#050505">
+      <img src="https://raw.githubusercontent.com/rohitbandi0311-afk/rohitbandi0311-afk/output/github-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
+      <br/>
+      <sub><b>⌁ The contribution snake follows my GitHub activity — refreshed automatically by GitHub Actions.</b></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
