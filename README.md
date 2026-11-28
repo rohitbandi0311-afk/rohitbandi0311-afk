@@ -183,6 +183,14 @@
   <img src="https://ghchart.rshah.org/FF6B00/rohitbandi0311-afk" alt="GitHub contribution calendar" width="100%" />
 </div>
 
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/rohitbandi0311-afk/rohitbandi0311-afk/output/github-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
+  <br/>
+  <sub>⌁ The contribution snake follows my GitHub activity — refreshed automatically by GitHub Actions.</sub>
+</div>
+
 ---
 
 <h2 align="center">◈ LET'S BUILD WHAT'S NEXT</h2>
