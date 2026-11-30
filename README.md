@@ -37,7 +37,7 @@
   <sub>Student · Developer · Builder</sub>
 </td>
 <td width="80%" valign="middle">
-  I'm a **second-year B.Tech student in CSE (Data Science) at Aditya University**, interested in building practical software at the intersection of **AI/ML, data and full-stack development**.
+  I'm a **second-year B.Tech student in CSE (Data Science) at Harita University**, interested in building practical software at the intersection of **AI/ML, data and full-stack development**.
 
   I enjoy taking ideas from problem statements to working prototypes—then learning from feedback, improving the experience and making the solution more useful.
 
@@ -131,6 +131,58 @@
 
 <div align="center">
   <a href="https://github.com/rohitbandi0311-afk?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-FF6B00?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" /></a>
+</div>
+
+---
+
+<h2 align="center">✧ MORE EXPERIMENTS & BUILDS</h2>
+
+<p align="center"><sub>More of my GitHub workspace — prototypes, coursework and experiments.</sub></p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ SiteSentry AI
+Gemma-powered website security and repair assistant prototype.
+
+<a href="https://github.com/rohitbandi0311-afk/SiteSentry-AI"><strong>EXPLORE REPOSITORY ↗</strong></a>
+
+### 🏫 ClassMate AI
+Personalized learning platform concept for identifying misconceptions and supporting targeted learning.
+
+<a href="https://github.com/rohitbandi0311-afk/ClassMate-AI"><strong>EXPLORE REPOSITORY ↗</strong></a>
+
+### 🏛️ CivicSignal AI
+Civic issue reporting prototype with serverless backend and optional AI-assisted triage.
+
+<a href="https://github.com/rohitbandi0311-afk/civicsignal-ai-backend"><strong>EXPLORE REPOSITORY ↗</strong></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🍅 TomatoSetu
+Telugu-first voice-based tomato farmer and buyer-matching prototype.
+
+<a href="https://github.com/rohitbandi0311-afk/tomato-setu"><strong>EXPLORE REPOSITORY ↗</strong></a>
+
+### 💧 AquaResQ
+Multi-pond aquaculture emergency intelligence and resource optimization prototype.
+
+<a href="https://github.com/rohitbandi0311-afk/AquaResQ"><strong>EXPLORE REPOSITORY ↗</strong></a>
+
+### 🎓 University Management System
+DBMS capstone project using MySQL.
+
+<a href="https://github.com/rohitbandi0311-afk/university-management-system-dbms"><strong>EXPLORE REPOSITORY ↗</strong></a>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+  <a href="https://github.com/rohitbandi0311-afk/Student-Portfolio"><img src="https://img.shields.io/badge/STUDENT_PORTFOLIO-OPEN-00BFD6?style=for-the-badge&logo=github&logoColor=white" alt="Student portfolio" /></a>
+  <a href="https://github.com/rohitbandi0311-afk?tab=repositories"><img src="https://img.shields.io/badge/ALL_PROJECTS-EXPLORE-FF6B00?style=for-the-badge&logo=github&logoColor=white" alt="All projects" /></a>
 </div>
 
 ---
