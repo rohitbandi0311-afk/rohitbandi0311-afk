@@ -235,6 +235,10 @@ DBMS capstone project using MySQL.
   <img src="https://ghchart.rshah.org/FF6B00/rohitbandi0311-afk" alt="GitHub contribution calendar" width="100%" />
 </div>
 
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rohitbandi0311-afk&bg_color=080808&color=FF8A32&line=00E5FF&point=39FF88&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph in dark orange, cyan and emerald theme" width="100%" />
+</div>
+
 <br/>
 
 <div align="center">
